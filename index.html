@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Cricket Stadium Manager</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <header class="top">
+      <div>
+        <h1>Cricket Stadium Manager</h1>
+        <p class="sub">T20 stadium sim — manage tickets & food, finish 20 overs</p>
+      </div>
+      <div id="controls">
+        <button id="nextBallBtn">Next Ball <span id="overLabel">0.0</span></button>
+      </div>
+    </header>
+
+    <main class="main">
+      <section class="panel stats">
+        <div class="stat"><div class="label">Cash</div><div id="cash" class="value">₹0</div></div>
+        <div class="stat"><div class="label">Avg Happiness</div><div id="happiness" class="value">0</div></div>
+        <div class="stat"><div class="label">Occupancy</div><div id="occupancy" class="value">0%</div></div>
+        <div class="stat"><div class="label">Staff</div><div id="staff" class="value">0</div></div>
+      </section>
+
+      <section class="panel stadium">
+        <h2>Stadium Overview</h2>
+        <div id="stadiumSeats" class="seats"></div>
+        <div class="ticket-control">
+          <label>Ticket Price: <span id="priceLabel">₹500</span></label>
+          <input id="priceRange" type="range" min="200" max="1200" step="50" value="500">
+        </div>
+        <div class="ops">
+          <button id="hireBtn">Hire Temp (+1) - ₹800</button>
+          <button id="promoBtn">Fan Promo - ₹600</button>
+        </div>
+      </section>
+
+      <section class="panel stalls">
+        <h2>Stalls</h2>
+        <div class="stall" data-key="Drinks">
+          <div class="name">Drinks</div>
+          <div>Stock: <span class="stock">0</span></div>
+          <div>Queue: <span class="queue">0</span></div>
+          <div class="actions">
+            <button class="allocate">Allocate +10</button>
+            <button class="restock">Restock - ₹500</button>
+          </div>
+        </div>
+        <div class="stall" data-key="Snacks">
+          <div class="name">Snacks</div>
+          <div>Stock: <span class="stock">0</span></div>
+          <div>Queue: <span class="queue">0</span></div>
+          <div class="actions">
+            <button class="allocate">Allocate +10</button>
+            <button class="restock">Restock - ₹500</button>
+          </div>
+        </div>
+        <div class="stall" data-key="Combo">
+          <div class="name">Combo</div>
+          <div>Stock: <span class="stock">0</span></div>
+          <div>Queue: <span class="queue">0</span></div>
+          <div class="actions">
+            <button class="allocate">Allocate +10</button>
+            <button class="restock">Restock - ₹500</button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div>v1.0 — built for you</div>
+    </footer>
+  </div>
+
+  <!-- Result Screen -->
+  <div id="resultOverlay" class="overlay hidden">
+    <div class="resultCard">
+      <h2>MATCH OVER 🏏</h2>
+      <div class="scoreboard">
+        <div><strong>Final Cash</strong><div id="resCash" class="big">₹0</div></div>
+        <div><strong>Profit</strong><div id="resProfit" class="big">₹0</div></div>
+        <div><strong>Avg Happiness</strong><div id="resHap" class="big">0 / 100</div></div>
+        <div><strong>Attendance</strong><div id="resAttend" class="big">0</div></div>
+        <div><strong>Total Tickets Sold</strong><div id="resTickets" class="big">0</div></div>
+      </div>
+      <div class="resActions">
+        <button id="playAgainBtn">PLAY AGAIN</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

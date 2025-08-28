@@ -1,0 +1,1 @@
+Open index.html in your browser to play. Drag folder to Netlify Drop to deploy.

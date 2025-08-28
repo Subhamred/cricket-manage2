@@ -1,0 +1,41 @@
+/* Simple cricket-themed styling */
+:root{
+  --green:#0b6b33;
+  --field:#88c070;
+  --card: rgba(255,255,255,0.06);
+  --glass: rgba(255,255,255,0.06);
+}
+*{box-sizing:border-box}
+body{margin:0;font-family:Inter,Arial,Helvetica,sans-serif;background:linear-gradient(180deg,#7ccf6b 0%, #4aa03a 100%);color:#fff;min-height:100vh}
+.app{max-width:1100px;margin:24px auto;padding:18px}
+.top{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px}
+.top h1{margin:0;font-size:24px;letter-spacing:0.5px}
+.sub{color:rgba(255,255,255,0.85);margin-top:4px;font-size:13px}
+#nextBallBtn{background:#0f172a;color:#fff;padding:10px 14px;border-radius:8px;border:none;cursor:pointer}
+.main{display:grid;grid-template-columns:280px 1fr;gap:14px}
+.panel{background:var(--glass);padding:14px;border-radius:12px;backdrop-filter: blur(4px)}
+.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.stat{background:rgba(255,255,255,0.04);padding:10px;border-radius:10px}
+.label{font-size:12px;color:rgba(255,255,255,0.8)}
+.value{font-weight:700;font-size:18px;margin-top:6px}
+.stadium h2{margin-top:0}
+.seats{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin-bottom:10px}
+.seats .seatCard{background:rgba(255,255,255,0.03);padding:10px;border-radius:8px}
+.ticket-control{margin:10px 0}
+.ops{display:flex;gap:8px}
+.ops button{flex:1;padding:8px;border-radius:8px;border:none;cursor:pointer}
+.stalls{display:flex;gap:10px;flex-direction:column}
+.stall{display:flex;justify-content:space-between;align-items:center;padding:8px;border-radius:8px;background:rgba(0,0,0,0.06)}
+.stall .actions{display:flex;gap:6px}
+.stall button{padding:6px 8px;border-radius:8px;border:none;cursor:pointer}
+.footer{text-align:center;margin-top:16px;color:rgba(255,255,255,0.85);font-size:13px}
+
+/* Result overlay */
+.overlay{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(2,6,23,0.6)}
+.hidden{display:none}
+.resultCard{background:linear-gradient(180deg,#08321f,#0b3b19);padding:18px;border-radius:12px;color:#fff;width:760px;box-shadow:0 20px 50px rgba(0,0,0,0.5)}
+.resultCard h2{color:#ffd24d;margin:0 0 6px 0}
+.scoreboard{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:12px}
+.scoreboard .big{font-size:22px;margin-top:6px;font-weight:700;color:#fff}
+.resActions{display:flex;justify-content:center;margin-top:16px}
+#playAgainBtn{background:#ffd24d;border:none;padding:10px 18px;border-radius:10px;cursor:pointer;font-weight:700}
